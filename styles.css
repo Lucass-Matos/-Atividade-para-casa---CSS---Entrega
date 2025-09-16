@@ -1,0 +1,30 @@
+/* Siga as orientações no arquivo README para concluir o exercício */
+
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+   background-color: green;
+}
+ .cabecalho {
+      background-color: rgba(117, 109, 109, 0.973);
+      text-align: center;
+    }
+
+    .titulo {
+      font-size: 32px;
+      font-weight: bold;
+      color: white;
+    }
+
+    .subtitulo {
+      color: white;
+    }
+
+    .conteudo {
+      background-color: rgb(33, 10, 240);
+      color: rgb(0, 0, 0);
+    }
+
+    .conteudo h1 {
+      color: rgb(255, 255, 255);
+    }
